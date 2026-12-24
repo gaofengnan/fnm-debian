@@ -134,8 +134,8 @@ build_architecture() {
     fi
 
     # One package for every suite: upstream ships one binary per architecture.
-    # The fixed ~griffo keeps it below a distro's own build of the same version.
-    FULL_VERSION="$FNM_VERSION-${BUILD_VERSION}~griffo_${build_arch}"
+    # The fixed ~gaofn keeps it below a distro's own build of the same version.
+    FULL_VERSION="$FNM_VERSION-${BUILD_VERSION}~gaofn_${build_arch}"
     echo "  Building $FULL_VERSION"
 
     if ! docker build . -t "fnm-$build_arch" \

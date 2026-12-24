@@ -2,6 +2,8 @@
 
 # fnm
 
+> Fork of [dariogriffo/fnm-debian](https://github.com/dariogriffo/fnm-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **Fast and simple Node.js version manager, built in Rust.**
 
 ![GitHub Release](https://img.shields.io/github/v/release/Schniz/fnm?display_name=tag)

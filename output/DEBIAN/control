@@ -1,10 +1,10 @@
 Source: fnm
 Section: devel
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://github.com/Schniz/fnm
 Package: fnm
-Version: FNM_VERSION-BUILD_VERSION~griffo
+Version: FNM_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Depends: FNM_DEPENDS
 Description: fast and simple Node.js version manager
