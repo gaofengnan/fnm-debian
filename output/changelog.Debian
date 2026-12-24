@@ -1,0 +1,30 @@
+fnm (FULL_VERSION) stable; urgency=low
+
+  ## 1.39.0
+
+  - `fnm env --use-on-cd` applies the starting version while it runs,
+    instead of needing an extra `fnm use` from the shell hook, so new
+    shells start faster.
+    ([#1516](https://github.com/Schniz/fnm/pull/1516))
+  - `fnm install` has a `--use` flag that switches to the version it just
+    installed. ([#1435](https://github.com/Schniz/fnm/pull/1435))
+  - `fnm default` with no version prints the current default.
+    ([#1268](https://github.com/Schniz/fnm/pull/1268))
+  - The `--use-on-cd` hook is no longer added twice when zsh re-sources its
+    configuration. ([#1517](https://github.com/Schniz/fnm/pull/1517))
+
+  ## 1.38.1
+
+  - `--use-on-cd` no longer fails in projects whose package.json has no
+    `engines` key. ([#1326](https://github.com/Schniz/fnm/pull/1326))
+
+  ## 1.38.0
+
+  - `--resolve-engines` is on by default: when there is no .node-version or
+    .nvmrc, the `engines.node` field of package.json picks the version.
+    ([#1265](https://github.com/Schniz/fnm/pull/1265))
+  - `install` and `uninstall` have the short aliases `i` and `uni`.
+    ([#1277](https://github.com/Schniz/fnm/pull/1277))
+
+  Older entries have been trimmed. The complete upstream changelog lives at
+  https://github.com/Schniz/fnm/blob/master/CHANGELOG.md

@@ -1,0 +1,21 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded / extracted upstream release artifacts
+fnm-linux/
+fnm-arm64/
+fnm-arm32/
+fnm-*.zip
+/completions/
+/usr/
+/DEBIAN/
+/t/
+.fnm_release_name
+
+.idea/*
+.DS_Store

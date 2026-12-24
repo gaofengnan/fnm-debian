@@ -1,0 +1,23 @@
+Source: fnm
+Section: devel
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Homepage: https://github.com/Schniz/fnm
+Package: fnm
+Version: FNM_VERSION-BUILD_VERSION~griffo
+Architecture: SUPPORTED_ARCHITECTURES
+Depends: FNM_DEPENDS
+Description: fast and simple Node.js version manager
+ fnm (Fast Node Manager) installs and switches between Node.js versions.
+ It downloads official Node.js builds into your home directory, picks the
+ version a project asks for from .node-version, .nvmrc or the engines field
+ of package.json, and can switch automatically when you cd into a project.
+ It is a single binary written in Rust and starts fast enough to run on
+ every shell prompt.
+ .
+ This package installs the fnm command with bash, zsh and fish completions.
+ Node.js versions are not installed system-wide: fnm puts them in
+ ~/.local/share/fnm (by default) for each user. Enable it in your shell with
+ eval "$(fnm env --use-on-cd)" (bash and zsh) or
+ fnm env --use-on-cd | source (fish). fnm does not update itself; new
+ releases come through apt.
