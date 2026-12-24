@@ -5,7 +5,6 @@
 
 <h1>
    <p align="center">
-     <a href="https://github.com/Schniz/fnm"><img src="https://github.com/dariogriffo/fnm-debian/blob/main/fnm-logo.svg" alt="fnm" width="320" style="margin-right: 20px"></a>
      <a href="https://www.debian.org/"><img src="https://github.com/dariogriffo/fnm-debian/blob/main/debian-logo.png" alt="Debian Logo" width="104" style="margin-left: 20px"></a>
      <br>fnm for Debian
    </p>
